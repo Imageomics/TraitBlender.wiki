@@ -3,7 +3,6 @@
 - [World Background](#world-background)
 - [Background](#background)
 - [Lights](#lights)
-- [Lights](#lights)
 - [Camera](#camera)
 - [3D Export](#3d-export)
 - [Segmentation / Vertex Groups](#segmentation-/-vertex-groups)
@@ -35,8 +34,6 @@ TraitBlender offers various options for setting the world background in your 3D 
 In addition to the world background, TraitBlender provides additional options for background elements. Learn more in this section.
 
 ---
-
-### Lights
 
 ### Lights
 
