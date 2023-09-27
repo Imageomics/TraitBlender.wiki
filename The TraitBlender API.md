@@ -10,30 +10,6 @@ This documentation provides comprehensive details on various aspects of the Trai
 - [Other](#other)
 
 
-This documentation provides comprehensive details on various aspects of the TraitBlender API, including functions, classes, and operators for controlling lights, backgrounds, and more. Refer to the table of contents for easy navigation.
-
-## Table of Contents
-- [Mesh Generation](#mesh-generation)
-- [World Background](#world-background)
-- [Lights](#lights)
-- [Camera](#camera)
-- [3D Export](#3d-export)
-- [Segmentation / Vertex Groups](#segmentation-/-vertex-groups)
-- [Other](#other)
-- [Background](#background)
-- [Background](#background)
-
-## Table of Contents
-- [Mesh Generation](#mesh-generation)
-- [World Background](#world-background)
-- [Background](#background)
-- [Lights](#lights)
-- [Camera](#camera)
-- [3D Export](#3d-export)
-- [Segmentation / Vertex Groups](#segmentation-/-vertex-groups)
-- [Other](#other)
-- [Background](#background)
-
 # The TraitBlender API
 
 ---
