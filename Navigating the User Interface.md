@@ -1,10 +1,9 @@
 # Navigating the User Interface
-
-![Blender User Interface](imgs/gui.png)
-
 ---
 
 ## Overview
+
+![Blender User Interface](imgs/gui.png)
 
 Blender offers a rich and complex user interface, designed to provide you with all the tools you need for 3D design, animation, and rendering. This guide aims to help you navigate through Blender's interface effectively.
 
