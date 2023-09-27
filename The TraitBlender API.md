@@ -3,6 +3,7 @@ This documentation provides comprehensive details on various aspects of the Trai
 ## Table of Contents
 - [Mesh Generation](#mesh-generation)
 - [World Background](#world-background)
+- [Background](#background)
 - [Lights](#lights)
 - [Camera](#camera)
 - [3D Export](#3d-export)
