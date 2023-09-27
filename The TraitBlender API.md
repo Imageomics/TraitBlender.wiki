@@ -30,12 +30,10 @@ In addition to the world background, TraitBlender provides additional options fo
 
 #### SunControls
 
-
-    Property group for controlling sun related attributes in Blender.
+Property group for controlling sun related attributes in Blender.
 
     Attributes:
         strength (FloatProperty): The strength of the sun light.
-    
 
 ##### Example
 
@@ -45,15 +43,13 @@ In addition to the world background, TraitBlender provides additional options fo
 
 #### HideSunsOperator
 
-
-    This operator hides or unhides sun objects in the Blender scene.
+This operator hides or unhides sun objects in the Blender scene.
 
     Attributes:
         bl_idname (str): Blender's internal name for this operator.
         bl_label (str): The label for this operator.
         bl_options (set): Options for this operator.
         sun_names (StringProperty): Comma-separated names of sun objects to be hidden or unhidden.
-    
 
 ##### Example
 
@@ -63,15 +59,13 @@ In addition to the world background, TraitBlender provides additional options fo
 
 #### ToggleSunsOperator
 
-
-    This operator toggles the presence of sun objects in the Blender scene.
+This operator toggles the presence of sun objects in the Blender scene.
 
     Attributes:
         bl_idname (str): Blender's internal name for this operator.
         bl_label (str): The label for this operator.
         bl_options (set): Options for this operator.
         distance (FloatProperty): Distance from the active object to place the suns.
-    
 
 ##### Example
 
@@ -81,14 +75,12 @@ In addition to the world background, TraitBlender provides additional options fo
 
 #### UpdateSunStrengthOperator
 
-
-    This operator updates the strength of sun objects in the Blender scene.
+This operator updates the strength of sun objects in the Blender scene.
 
     Attributes:
         bl_idname (str): Blender's internal name for this operator.
         bl_label (str): The label for this operator.
         bl_options (set): Options for this operator.
-    
 
 ##### Example
 
@@ -98,8 +90,7 @@ In addition to the world background, TraitBlender provides additional options fo
 
 #### SunControlsPanel
 
-
-    This panel provides controls for managing sun objects in Blender's UI.
+This panel provides controls for managing sun objects in Blender's UI.
 
     Attributes:
         bl_label (str): The label for this panel.
@@ -109,7 +100,6 @@ In addition to the world background, TraitBlender provides additional options fo
         bl_category (str): The category where this panel appears.
         bl_context (str): The context in which this panel appears.
         bl_options (set): Options for this panel.
-    
 
 ##### Example
 
@@ -119,15 +109,13 @@ In addition to the world background, TraitBlender provides additional options fo
 
 #### execute
 
-
-        Executes the operator, updating the strength of specified sun objects.
+Executes the operator, updating the strength of specified sun objects.
 
         Parameters:
             context: Blender's context object.
 
         Returns:
             dict: A dictionary indicating the execution status.
-        
 
 ##### Example
 
@@ -137,12 +125,10 @@ In addition to the world background, TraitBlender provides additional options fo
 
 #### draw
 
-
-        Draws the UI elements for this panel.
+Draws the UI elements for this panel.
 
         Parameters:
             context: Blender's context object.
-        
 
 ##### Example
 
