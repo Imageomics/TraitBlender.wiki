@@ -1,4 +1,4 @@
-## Custom Sidebar
+## Package Information
 
 **Maintainer:** [calebc22@vt.edu](mailto:calebc22@vt.edu)
 
