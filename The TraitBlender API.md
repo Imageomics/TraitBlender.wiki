@@ -37,6 +37,12 @@ In addition to the world background, TraitBlender provides additional options fo
         strength (FloatProperty): The strength of the sun light.
     
 
+##### Example
+
+```python
+# In Progress
+```
+
 #### HideSunsOperator
 
 
@@ -48,6 +54,12 @@ In addition to the world background, TraitBlender provides additional options fo
         bl_options (set): Options for this operator.
         sun_names (StringProperty): Comma-separated names of sun objects to be hidden or unhidden.
     
+
+##### Example
+
+```python
+# In Progress
+```
 
 #### ToggleSunsOperator
 
@@ -61,6 +73,12 @@ In addition to the world background, TraitBlender provides additional options fo
         distance (FloatProperty): Distance from the active object to place the suns.
     
 
+##### Example
+
+```python
+# In Progress
+```
+
 #### UpdateSunStrengthOperator
 
 
@@ -71,6 +89,12 @@ In addition to the world background, TraitBlender provides additional options fo
         bl_label (str): The label for this operator.
         bl_options (set): Options for this operator.
     
+
+##### Example
+
+```python
+# In Progress
+```
 
 #### SunControlsPanel
 
@@ -87,6 +111,12 @@ In addition to the world background, TraitBlender provides additional options fo
         bl_options (set): Options for this panel.
     
 
+##### Example
+
+```python
+# In Progress
+```
+
 #### execute
 
 
@@ -99,6 +129,12 @@ In addition to the world background, TraitBlender provides additional options fo
             dict: A dictionary indicating the execution status.
         
 
+##### Example
+
+```python
+# In Progress
+```
+
 #### draw
 
 
@@ -107,6 +143,12 @@ In addition to the world background, TraitBlender provides additional options fo
         Parameters:
             context: Blender's context object.
         
+
+##### Example
+
+```python
+# In Progress
+```
 
 
 
