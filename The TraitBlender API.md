@@ -26,6 +26,90 @@ In addition to the world background, TraitBlender provides additional options fo
 
 ### Lights
 
+### Lights
+
+#### SunControls
+
+
+    Property group for controlling sun related attributes in Blender.
+
+    Attributes:
+        strength (FloatProperty): The strength of the sun light.
+    
+
+#### HideSunsOperator
+
+
+    This operator hides or unhides sun objects in the Blender scene.
+
+    Attributes:
+        bl_idname (str): Blender's internal name for this operator.
+        bl_label (str): The label for this operator.
+        bl_options (set): Options for this operator.
+        sun_names (StringProperty): Comma-separated names of sun objects to be hidden or unhidden.
+    
+
+#### ToggleSunsOperator
+
+
+    This operator toggles the presence of sun objects in the Blender scene.
+
+    Attributes:
+        bl_idname (str): Blender's internal name for this operator.
+        bl_label (str): The label for this operator.
+        bl_options (set): Options for this operator.
+        distance (FloatProperty): Distance from the active object to place the suns.
+    
+
+#### UpdateSunStrengthOperator
+
+
+    This operator updates the strength of sun objects in the Blender scene.
+
+    Attributes:
+        bl_idname (str): Blender's internal name for this operator.
+        bl_label (str): The label for this operator.
+        bl_options (set): Options for this operator.
+    
+
+#### SunControlsPanel
+
+
+    This panel provides controls for managing sun objects in Blender's UI.
+
+    Attributes:
+        bl_label (str): The label for this panel.
+        bl_idname (str): Blender's internal name for this panel.
+        bl_space_type (str): The space where this panel appears.
+        bl_region_type (str): The region where this panel appears.
+        bl_category (str): The category where this panel appears.
+        bl_context (str): The context in which this panel appears.
+        bl_options (set): Options for this panel.
+    
+
+#### execute
+
+
+        Executes the operator, updating the strength of specified sun objects.
+
+        Parameters:
+            context: Blender's context object.
+
+        Returns:
+            dict: A dictionary indicating the execution status.
+        
+
+#### draw
+
+
+        Draws the UI elements for this panel.
+
+        Parameters:
+            context: Blender's context object.
+        
+
+
+
 Lighting is crucial for bringing out the details in your 3D models. This section explains how TraitBlender handles lighting.
 
 ---
