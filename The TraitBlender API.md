@@ -1,16 +1,5 @@
 # The TraitBlender API
 
-## Table of Contents
-1. [Structure of TraitBlender](#structure-of-traitblender)
-   - [Mesh Generation](#mesh-generation)
-   - [World Background](#world-background)
-   - [Background](#background)
-   - [Lights](#lights)
-   - [Camera](#camera)
-   - [3D Export](#3d-export)
-   - [Segmentation / Vertex Groups](#segmentation--vertex-groups)
-   - [Other](#other)
-
 ---
 
 ## Structure of TraitBlender

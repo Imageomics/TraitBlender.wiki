@@ -1,9 +1,5 @@
 # Using Python with Blender
 
-## Table of Contents
-1. [The bpy module](#the-bpy-module)
-2. [Using pip](#using-pip)
-
 ---
 
 ## The bpy module

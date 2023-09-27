@@ -2,16 +2,9 @@
 
 ![Blender User Interface](imgs/gui.png)
 
-## Table of Contents
-1. [Introduction](#introduction)
-2. [Layout](#layout)
-3. [Editor Types](#editor-types)
-4. [Navigating Panels](#navigating-panels)
-5. [Shortcuts](#shortcuts)
-
 ---
 
-## Introduction
+## Overview
 
 Blender offers a rich and complex user interface, designed to provide you with all the tools you need for 3D design, animation, and rendering. This guide aims to help you navigate through Blender's interface effectively.
 
