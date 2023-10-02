@@ -1,7 +1,3 @@
-Certainly, Caleb. Here's a more balanced version, written in a style suitable for a wiki.
-
----
-
 # Raupian Coiling: A Mathematical Framework for Mollusk Shell Geometry
 
 ## Introduction
@@ -58,10 +54,3 @@ z(u, v) = h(u, v, S, D, T, W)
 
 Here, \( u \) and \( v \) are variables that range over specific intervals.
 
-## Conclusion
-
-Raupian coiling offers a robust framework for understanding the geometric and evolutionary aspects of mollusk shells. The model's parameters provide a comprehensive way to explore the constraints and variations in natural shell forms.
-
----
-
-I hope this version strikes a better balance between formality and readability. Feel free to let me know if you'd like any further adjustments!
