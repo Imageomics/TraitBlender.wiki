@@ -1,4 +1,4 @@
-# Raupian Coiling: A Mathematical Framework for Mollusk Shell Geometry
+# Raupian Coiling
 
 ## Introduction
 
