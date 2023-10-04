@@ -12,6 +12,9 @@ Raupian morphospaces can have up to four parameters:
     3) T - The relative height of the spire in non-planispiral mollusks
     4) S - Partially describes the shape of the generating curve
 
-![](imgs/gerber_2017_fig1a.png)
-*Figure 1a from Gerber et al 2017*
+<div style="text-align:center;">
+  <img src="imgs/gerber_2017_fig1a.png" style="width:50%;">
+  <br>
+  <i>Figure 1a from Gerber et al 2017</i>
+</div>
 
