@@ -13,7 +13,7 @@ Raupian morphospaces can have up to four parameters:
     4) S - Partially describes the shape of the generating curve
 
 <div style="text-align:center;">
-  <img src="imgs/gerber_2017_fig1a.png" style="width:50%;">
+  <img src="imgs/gerber_2017_fig1a.png" style="width:10%;">
   <br>
   <i>Figure 1a from Gerber et al 2017</i>
 </div>
