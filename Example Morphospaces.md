@@ -18,3 +18,9 @@ Raupian morphospaces can have up to four parameters:
   <i>Figure 1a from Gerber et al 2017</i>
 </div>
 
+
+<h2>References</h2>
+<ol>
+  <li>Gerber, S. The geometry of morphospaces: lessons from the classic Raup shell coiling model. Biological Reviews 92, 1142–1155 (2017).</li>
+</ol>
+
