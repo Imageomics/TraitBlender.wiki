@@ -7,10 +7,10 @@ Raupian coiling is a mathematical model developed by David M. Raup to describe t
 ## Parameters
 
 Raupian morphospaces can have up to four parameters:
-    1) W - The rate of increase of the generaring curve per revolution
-    2) D - The distance of the generating curve to the coiling axis
-    3) T - The relative height of the spire in non-planispiral mollusks
-    4) S - Partially describes the shape of the generating curve
+1) W - The rate of increase of the generaring curve per evolution
+2) D - The distance of the generating curve to the coiling axis
+3) T - The relative height of the spire in non-planispiral mollusks
+4) S - Partially describes the shape of the generating curve
 
 <div style="text-align:center;">
   <img src="imgs/gerber_2017_fig1a.png" style="width:10%;">
