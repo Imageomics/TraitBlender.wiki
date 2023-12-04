@@ -2,7 +2,7 @@
 
 <img src="imgs/logo.png" width="400" height="400">
 
-### WORK IN PROGRESS
+<h3>WORK IN PROGRESS</h3>
 <p>
   This is the wiki for TraitBlender, a Blender addon and workflow for simulating raw datasets. 
 </p>
